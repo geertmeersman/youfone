@@ -1,16 +1,24 @@
 # Changelog
 
+## [v1.1.2](https://github.com/geertmeersman/youfone/tree/v1.1.2) (2026-12-08)
+
+[Full Changelog](https://github.com/geertmeersman/youfone/compare/v1.1.1...v1.1.2)
+
+**Closed issues:**
+
+- Integration fails with "error importing platform config\_flow" [\#292](https://github.com/geertmeersman/youfone/issues/292)
+
+**Merged pull requests:**
+
+- fix: replace deprecated UNDEFINED with Undefined from homeassistant.helpers.typing [\#294](https://github.com/geertmeersman/youfone/pull/294) ([geertmeersman](https://github.com/geertmeersman))
+
 ## [v1.1.1](https://github.com/geertmeersman/youfone/tree/v1.1.1) (2026-11-24)
 
-[Full Changelog](https://github.com/geertmeersman/youfone/compare/v1.1.0.beta1...v1.1.1)
+[Full Changelog](https://github.com/geertmeersman/youfone/compare/v1.1.0...v1.1.1)
 
 **Merged pull requests:**
 
 - fix: config\_flow import, reauth flow, auth error handling and debug log redaction [\#293](https://github.com/geertmeersman/youfone/pull/293) ([geertmeersman](https://github.com/geertmeersman))
-
-## [v1.1.0.beta1](https://github.com/geertmeersman/youfone/tree/v1.1.0.beta1) (2026-11-24)
-
-[Full Changelog](https://github.com/geertmeersman/youfone/compare/v1.1.0...v1.1.0.beta1)
 
 ## [v1.1.0](https://github.com/geertmeersman/youfone/tree/v1.1.0) (2026-11-22)
 
