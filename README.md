@@ -1,15 +1,14 @@
 <img src="https://github.com/geertmeersman/youfone/raw/main/custom_components/youfone/brand/logo.png"
      alt="Youfone"
      align="right"
-     style="width: 200px;margin-right: 10px;" />
-
+     style="width: 200px; margin-right: 10px;" />
 # Youfone for Home Assistant
 
-A Home Assistant integration allowing to monitor your Youfone usage
+A Home Assistant integration to monitor your Youfone usage.
 
-> **Note:** To avoid IP blacklisting, the update interval is set to a minimum of 2 hours (configurable). On restart, Home Assistant loads data from local storage and refreshes after the configured interval.
+> To avoid IP blacklisting, the update interval is set to a minimum of 2 hours (configurable). On restart, Home Assistant loads data from local storage and refreshes after the configured interval.
 
-### Features
+## Features
 
 - 📱 Mobile data usage sensors
 - 🌍 World roaming bundle sensors
@@ -20,73 +19,41 @@ A Home Assistant integration allowing to monitor your Youfone usage
 
 ---
 
-<!-- [START BADGES] -->
-<!-- Please keep comment here to allow auto update -->
-
-[![maintainer](https://img.shields.io/badge/maintainer-Geert%20Meersman-green?style=for-the-badge&logo=github)](https://github.com/geertmeersman)
-[![buyme_coffee](https://img.shields.io/badge/Buy%20me%20an%20Omer-donate-yellow?style=for-the-badge&logo=buymeacoffee)](https://www.buymeacoffee.com/geertmeersman)
-
+[![Maintainer](https://img.shields.io/badge/maintainer-Geert%20Meersman-green?style=for-the-badge&logo=github)](https://github.com/geertmeersman)
+[![Buy me an Omer](https://img.shields.io/badge/Buy%20me%20an%20Omer-donate-yellow?style=for-the-badge&logo=buymeacoffee)](https://www.buymeacoffee.com/geertmeersman)
 
 [![MIT License](https://img.shields.io/github/license/geertmeersman/youfone?style=flat-square)](https://github.com/geertmeersman/youfone/blob/master/LICENSE)
-[![hacs_badge](https://img.shields.io/badge/HACS-Default-41BDF5.svg?style=flat-square)](https://github.com/hacs/integration)
+[![HACS Default](https://img.shields.io/badge/HACS-Default-41BDF5.svg?style=flat-square)](https://github.com/hacs/integration)
 
-[![Open your Home Assistant instance and open the repository inside the Home Assistant Marketplace.](https://my.home-assistant.io/badges/hacs_repository.svg?style=flat-square)](https://my.home-assistant.io/redirect/hacs_repository/?owner=geertmeersman&repository=youfone&category=integration)
+[![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg?style=flat-square)](https://my.home-assistant.io/redirect/hacs_repository/?owner=geertmeersman&repository=youfone&category=integration)
 
-[![GitHub issues](https://img.shields.io/github/issues/geertmeersman/youfone)](https://github.com/geertmeersman/youfone/issues)
-[![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/geertmeersman/youfone.svg)](http://isitmaintained.com/project/geertmeersman/youfone)
-[![Percentage of issues still open](http://isitmaintained.com/badge/open/geertmeersman/youfone.svg)](http://isitmaintained.com/project/geertmeersman/youfone)
+[![GitHub Issues](https://img.shields.io/github/issues/geertmeersman/youfone)](https://github.com/geertmeersman/youfone/issues)
+[![Resolve Time](http://isitmaintained.com/badge/resolution/geertmeersman/youfone.svg)](http://isitmaintained.com/project/geertmeersman/youfone)
+[![Open Issues](http://isitmaintained.com/badge/open/geertmeersman/youfone.svg)](http://isitmaintained.com/project/geertmeersman/youfone)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen.svg)](https://github.com/geertmeersman/youfone/pulls)
 
-[![Hacs and Hassfest validation](https://github.com/geertmeersman/youfone/actions/workflows/validate.yml/badge.svg)](https://github.com/geertmeersman/youfone/actions/workflows/validate.yml)
+[![Validation Status](https://github.com/geertmeersman/youfone/actions/workflows/validate.yml/badge.svg)](https://github.com/geertmeersman/youfone/actions/workflows/validate.yml)
 [![Python](https://img.shields.io/badge/Python-FFD43B?logo=python)](https://github.com/geertmeersman/youfone/search?l=python)
-
-[![manifest version](https://img.shields.io/github/manifest-json/v/geertmeersman/youfone/master?filename=custom_components%2Fyoufone%2Fmanifest.json)](https://github.com/geertmeersman/youfone)
-[![github release](https://img.shields.io/github/v/release/geertmeersman/youfone?logo=github)](https://github.com/geertmeersman/youfone/releases)
-[![github release date](https://img.shields.io/github/release-date/geertmeersman/youfone)](https://github.com/geertmeersman/youfone/releases)
+[![Latest Release](https://img.shields.io/github/v/release/geertmeersman/youfone?logo=github)](https://github.com/geertmeersman/youfone/releases)
 [![Downloads (latest release)](https://img.shields.io/github/downloads/geertmeersman/youfone/latest/total)](https://github.com/geertmeersman/youfone/releases/latest)
-[![github last-commit](https://img.shields.io/github/last-commit/geertmeersman/youfone)](https://github.com/geertmeersman/youfone/commits)
-[![github contributors](https://img.shields.io/github/contributors/geertmeersman/youfone)](https://github.com/geertmeersman/youfone/graphs/contributors)
-[![github commit activity](https://img.shields.io/github/commit-activity/y/geertmeersman/youfone?logo=github)](https://github.com/geertmeersman/youfone/commits/main)
+[![Last Commit](https://img.shields.io/github/last-commit/geertmeersman/youfone)](https://github.com/geertmeersman/youfone/commits)
 
-<!-- [END BADGES] -->
+---
 
-## Table of Contents
+## Table of contents
 
 - [Youfone for Home Assistant](#youfone-for-home-assistant)
   - [Features](#features)
-  - [Table of Contents](#table-of-contents)
+  - [Table of contents](#table-of-contents)
+  - [Entities](#entities)
   - [Installation](#installation)
     - [Using the Home Assistant Marketplace (recommended)](#using-the-home-assistant-marketplace-recommended)
     - [Manual](#manual)
-  - [Entities](#entities)
-  - [Contributions are welcome](#contributions-are-welcome)
+  - [Contributions](#contributions)
   - [Troubleshooting](#troubleshooting)
-    - [Enable debug logging](#enable-debug-logging)
-    - [Disable debug logging and download logs](#disable-debug-logging-and-download-logs)
   - [Screenshots](#screenshots)
   - [Code origin](#code-origin)
-
-## Installation
-
-### Using the [Home Assistant Marketplace](https://www.home-assistant.io/integrations/marketplace/) (recommended)
-
-**Click on this button:**
-
-[![Open your Home Assistant instance and open the repository inside the Home Assistant Marketplace.](https://my.home-assistant.io/badges/hacs_repository.svg?style=flat-square)](https://my.home-assistant.io/redirect/hacs_repository/?owner=geertmeersman&repository=youfone&category=integration)
-
-**or follow these steps:**
-
-1. Simply search for `Youfone` in the Home Assistant Marketplace and install it easily.
-2. Restart Home Assistant
-3. Add the 'Youfone' integration via HA Settings > 'Devices and Services' > 'Integrations'
-4. Provide your Youfone username and password
-
-### Manual
-
-1. Copy the `custom_components/youfone` directory into your `config/custom_components/` folder
-2. Restart Home Assistant
-3. Go to **Settings → Devices & Services → Add Integration**
-4. Search for `Youfone` and follow the configuration steps
+  - [License](#license)
 
 ## Entities
 
@@ -105,38 +72,61 @@ Each SIM card is represented as a separate device. The following sensors are cre
 
 ### World roaming sensors
 
-Shown only when a separately purchased world roaming bundle is active on the account (`SIM_ROAMING` card type).
+Shown only when a separately purchased world roaming bundle is active (`SIM_ROAMING` card type).
 
 | Entity | Description | Unit | Attributes |
 | ------ | ----------- | ---- | ---------- |
-| `sensor.youfone_sim_roaming_data_<msisdn>` | Roaming bundle data usage | % | Bundle name, destination (e.g. Marokko), used MB, total MB, due date, remaining days |
+| `sensor.youfone_sim_roaming_data_<msisdn>` | Roaming bundle data usage | % | Bundle name, destination, used MB, total MB, due date, remaining days |
 
-## Contributions are welcome
+## Installation
 
-If you want to contribute to this please read the [Contribution guidelines](CONTRIBUTING.md)
+### Using the [Home Assistant Marketplace](https://www.home-assistant.io/integrations/marketplace/) (recommended)
+
+**Click on this button:**
+
+[![Open your Home Assistant instance and open the repository inside the Home Assistant Marketplace.](https://my.home-assistant.io/badges/hacs_repository.svg?style=flat-square)](https://my.home-assistant.io/redirect/hacs_repository/?owner=geertmeersman&repository=youfone&category=integration)
+
+**or follow these steps:**
+
+1. Simply search for `Youfone` in the Home Assistant Marketplace and install it easily.
+2. Restart Home Assistant
+3. Go to **Settings > Devices & Services > Integrations** and add `Youfone`.
+4. Enter your Youfone username and password.
+
+### Manual Installation
+
+1. Copy the `custom_components/youfone` directory to `config/custom_components/youfone` in your Home Assistant setup.
+2. Restart Home Assistant.
+3. Follow steps 3 and 4 from the Marketplace installation.
+
+---
+
+## Contributions
+
+Contributions are welcome! Please read the [Contribution Guidelines](CONTRIBUTING.md) before submitting a PR.
+
+---
 
 ## Troubleshooting
 
-### Enable debug logging
+→ Full troubleshooting guide: [docs/troubleshooting.md](docs/troubleshooting.md)
 
-To enable debug logging, go to Settings -> Devices & Services and then click the triple dots for the Youfone integration and click Enable Debug Logging.
-
-![enable-debug-logging](https://raw.githubusercontent.com/geertmeersman/youfone/main/images/screenshots/enable-debug-logging.gif)
-
-### Disable debug logging and download logs
-
-Once you enable debug logging, you ideally need to make the error happen. Run your automation, change up your device or whatever was giving you an error and then come back and disable Debug Logging. Disabling debug logging is the same as enabling, but now you will see Disable Debug Logging. After you disable debug logging, it will automatically prompt you to download your log file. Please provide this logfile.
-
-![disable-debug-logging](https://raw.githubusercontent.com/geertmeersman/youfone/main/images/screenshots/disable-debug-logging.gif)
+---
 
 ## Screenshots
 
-### Sensors
-
 ![Sensors](https://github.com/geertmeersman/youfone/raw/main/images/screenshots/sensors.png)
+
+---
 
 ## Code origin
 
-The code of this Home Assistant integration has been written by analysing the calls done by the Youfone website.
+The code of this integration has been written by analysing the calls done by the Youfone website.
 
-I have no link with Youfone
+🚨 **Disclaimer:** This project is not affiliated with Youfone.
+
+---
+
+## License
+
+[MIT](LICENSE) © [Geert Meersman](https://github.com/geertmeersman)
