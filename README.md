@@ -1,4 +1,4 @@
-<img src="https://github.com/geertmeersman/youfone/raw/main/images/brand/logo.png"
+<img src="https://github.com/geertmeersman/youfone/raw/main/custom_components/youfone/brand/logo.png"
      alt="Youfone"
      align="right"
      style="width: 200px;margin-right: 10px;" />
